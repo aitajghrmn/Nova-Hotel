@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<HotelData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Rooms>
+    <Room>
+      <Number>101</Number>
+      <Type>Standard</Type>
+      <Price>50</Price>
+    </Room>
+    <Room>
+      <Number>102</Number>
+      <Type>Standard</Type>
+      <Price>50</Price>
+    </Room>
+    <Room>
+      <Number>103</Number>
+      <Type>Deluxe</Type>
+      <Price>80</Price>
+    </Room>
+    <Room>
+      <Number>104</Number>
+      <Type>Deluxe</Type>
+      <Price>80</Price>
+    </Room>
+    <Room>
+      <Number>105</Number>
+      <Type>Suite</Type>
+      <Price>120</Price>
+    </Room>
+  </Rooms>
+  <Reservations>
+    <Reservation>
+      <Id>1</Id>
+      <GuestName>Aysel Mammadova</GuestName>
+      <RoomNumber>101</RoomNumber>
+      <CheckIn>2026-12-21T00:00:00+04:00</CheckIn>
+      <CheckOut>2026-12-23T00:00:00+04:00</CheckOut>
+      <PricePerNight>50</PricePerNight>
+      <State>Booked</State>
+    </Reservation>
+    <Reservation>
+      <Id>2</Id>
+      <GuestName>Nigar Huseynli</GuestName>
+      <RoomNumber>103</RoomNumber>
+      <CheckIn>2026-12-20T00:00:00+04:00</CheckIn>
+      <CheckOut>2026-12-22T00:00:00+04:00</CheckOut>
+      <PricePerNight>80</PricePerNight>
+      <State>CheckedIn</State>
+    </Reservation>
+    <Reservation>
+      <Id>3</Id>
+      <GuestName>Elvin Aliyev</GuestName>
+      <RoomNumber>105</RoomNumber>
+      <CheckIn>2026-12-23T00:00:00+04:00</CheckIn>
+      <CheckOut>2026-12-26T00:00:00+04:00</CheckOut>
+      <PricePerNight>120</PricePerNight>
+      <State>Booked</State>
+    </Reservation>
+  </Reservations>
+</HotelData>

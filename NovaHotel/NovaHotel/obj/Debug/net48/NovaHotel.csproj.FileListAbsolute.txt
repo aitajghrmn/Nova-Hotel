@@ -1,0 +1,11 @@
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\bin\Debug\net48\Resources\room.jpg
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\bin\Debug\net48\NovaHotel.exe.config
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\bin\Debug\net48\NovaHotel.exe
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\bin\Debug\net48\NovaHotel.pdb
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.AssemblyInfo.cs
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.exe
+C:\Users\DELL\Desktop\NovaHotel\NovaHotel\obj\Debug\net48\NovaHotel.pdb
